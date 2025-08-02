@@ -2,7 +2,7 @@
   "name": "travel",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://adarsh254-git.github.io/Travel-Project",
+  "homepage": "https://Adarsh254-git.github.io/Travel-Project",
   "dependencies": {
     "@testing-library/dom": "^10.4.0",
     "@testing-library/jest-dom": "^6.6.3",
